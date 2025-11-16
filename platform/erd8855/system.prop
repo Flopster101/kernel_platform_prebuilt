@@ -1,0 +1,10 @@
+#
+# system.prop for erd8855
+#
+## IMS Packet Inital Start flag
+vendor.pktrouter=1
+
+# NFC
+persist.nfc.debug_enabled=true
+persist.nfc.vendor_debug_enabled=true
+persist.nfc.verbosevendorlog=enabled

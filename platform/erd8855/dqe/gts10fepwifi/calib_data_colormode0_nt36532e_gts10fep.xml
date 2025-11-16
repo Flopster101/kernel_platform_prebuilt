@@ -1,0 +1,30 @@
+﻿<Calib_Data>
+  <version>06100000</version>
+  <mode name="NATIVE" mode_id="0" gamut_name="NATIVE" gamut_id="0" intent_name="COLORIMETRIC" intent_id="0" subxml="off"></mode>
+  <mode name="NATIVE" mode_id="0" gamut_name="NATIVE" gamut_id="0" intent_name="TONE_MAP_COLORIMETRIC" intent_id="2" subxml="nt36532e_gts10fep_hdr"></mode>
+  <mode name="NATIVE" mode_id="0" gamut_name="NATIVE" gamut_id="0" intent_name="ENHANCE" intent_id="1" subxml="off"></mode>
+  <mode name="NATIVE" mode_id="0" gamut_name="NATIVE" gamut_id="0" intent_name="TONE_MAP_ENHANCE" intent_id="3" subxml="off"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="COLORIMETRIC" intent_id="0" subxml="nt36532e_gts10fep_natural"></mode>  
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x128" intent_id="296" subxml="nt36532e_gts10fep_W1V1"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x129" intent_id="297" subxml="nt36532e_gts10fep_W1V2"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x12a" intent_id="298" subxml="nt36532e_gts10fep_W1V3"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x11e" intent_id="286" subxml="nt36532e_gts10fep_W2V1"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x11f" intent_id="287" subxml="nt36532e_gts10fep_W2V2"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x120" intent_id="288" subxml="nt36532e_gts10fep_W2V3"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x114" intent_id="276" subxml="nt36532e_gts10fep_W3V1"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x115" intent_id="277" subxml="nt36532e_gts10fep_W3V2"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x116" intent_id="278" subxml="nt36532e_gts10fep_W3V3"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x10a" intent_id="266" subxml="nt36532e_gts10fep_W4V1"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x10b" intent_id="267" subxml="nt36532e_gts10fep_W4V2"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x10c" intent_id="268" subxml="nt36532e_gts10fep_W4V3"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x100" intent_id="256" subxml="nt36532e_gts10fep_W5V1"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x101" intent_id="257" subxml="nt36532e_gts10fep_W5V2"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="0x102" intent_id="258" subxml="nt36532e_gts10fep_W5V3"></mode>  
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="TONE_MAP_COLORIMETRIC" intent_id="2" subxml="off"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="ENHANCE" intent_id="1" subxml="off"></mode>
+  <mode name="DISPLAY_P3" mode_id="9" gamut_name="DISPLAY_P3" gamut_id="9" intent_name="TONE_MAP_ENHANCE" intent_id="3" subxml="off"></mode>
+  <mode name="SRGB" mode_id="7" gamut_name="SRGB" gamut_id="7" intent_name="COLORIMETRIC" intent_id="0" subxml="nt36532e_gts10fep_srgb_dither_truncate"></mode>
+  <mode name="SRGB" mode_id="7" gamut_name="SRGB" gamut_id="7" intent_name="TONE_MAP_COLORIMETRIC" intent_id="2" subxml="nt36532e_gts10fep_srgb_dither_truncate"></mode>
+  <mode name="SRGB" mode_id="7" gamut_name="SRGB" gamut_id="7" intent_name="ENHANCE" intent_id="1" subxml="nt36532e_gts10fep_srgb_dither_truncate"></mode>
+  <mode name="SRGB" mode_id="7" gamut_name="SRGB" gamut_id="7" intent_name="TONE_MAP_ENHANCE" intent_id="3" subxml="nt36532e_gts10fep_srgb_dither_truncate"></mode>
+</Calib_Data>
